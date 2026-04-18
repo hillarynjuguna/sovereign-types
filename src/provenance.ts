@@ -13,7 +13,7 @@ import { z } from "zod";
 
 // ─── Identity ────────────────────────────────────────────────────────────────
 
-export const ProvenanceIdSchema = z.string().uuid();
+export const ProvenanceIdSchema = z.string();
 export type ProvenanceId = z.infer<typeof ProvenanceIdSchema>;
 
 // ─── Envelope ────────────────────────────────────────────────────────────────
