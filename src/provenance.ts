@@ -45,6 +45,8 @@ export const ProvenanceEnvelopeSchema = z.object({
    * Format: base64(signature) || "." || base64(publicKey)
    */
   signature: z.string().optional(),
+  /** Confidence score (0-100) mapped from EnvelopeNode */
+  confidence: z.number().min(0).max(100).optional(),
 });
 
 export type ProvenanceEnvelope = z.infer<typeof ProvenanceEnvelopeSchema>;

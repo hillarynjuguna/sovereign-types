@@ -42,6 +42,8 @@ exports.ProvenanceEnvelopeSchema = zod_1.z.object({
      * Format: base64(signature) || "." || base64(publicKey)
      */
     signature: zod_1.z.string().optional(),
+    /** Confidence score (0-100) mapped from EnvelopeNode */
+    confidence: zod_1.z.number().min(0).max(100).optional(),
 });
 // ─── Lineage ──────────────────────────────────────────────────────────────────
 /**

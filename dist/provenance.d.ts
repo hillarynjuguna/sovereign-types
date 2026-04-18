@@ -26,6 +26,7 @@ export declare const ProvenanceEnvelopeSchema: z.ZodObject<{
     payload: z.ZodUnknown;
     merkleRoot: z.ZodOptional<z.ZodString>;
     signature: z.ZodOptional<z.ZodString>;
+    confidence: z.ZodOptional<z.ZodNumber>;
 }, z.core.$strip>;
 export type ProvenanceEnvelope = z.infer<typeof ProvenanceEnvelopeSchema>;
 /**
@@ -49,6 +50,7 @@ export declare const LedgerEntrySchema: z.ZodObject<{
         payload: z.ZodUnknown;
         merkleRoot: z.ZodOptional<z.ZodString>;
         signature: z.ZodOptional<z.ZodString>;
+        confidence: z.ZodOptional<z.ZodNumber>;
     }, z.core.$strip>;
     lineage: z.ZodObject<{
         envelopeId: z.ZodString;
